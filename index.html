@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script type="text/javascript">
+	atOptions = {
+		'key' : 'cde2368f3678f3ec0a5fb7e03507bb42',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/cde2368f3678f3ec0a5fb7e03507bb42/invoke.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tournament Arena - Free Fire Championships</title>
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-primary: #F8FAFC;
+            --bg-secondary: #E2E8F0;
+            --text-dark: #1E293B;
+            --accent-blue: #2563EB;
+            --accent-gold: #FBBF24;
+            --accent-red: #DC2626;
+            --border: #CBD5E1;
+            --success-green: #10B981;
+            --warning-orange: #F59E0B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Russo One', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .app-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--accent-blue), #1e40af);
+            color: white;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .wallet-balance {
+            background: var(--accent-gold);
+            color: var(--text-dark);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--accent-gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--text-dark);
+        }
+
+        /* Navigation */
+        .nav-tabs {
+            background: white;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 70px;
+            z-index: 90;
+        }
+
+        .nav-content {
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .nav-tab {
+            flex: 1;
+            padding: 1rem;
+            text-align: center;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: bold;
+            color: var(--text-dark);
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .nav-tab.active {
+            color: var(--accent-blue);
+            border-bottom-color: var(--accent-blue);
+        }
+
+        .nav-tab:hover {
+            background: var(--bg-secondary);
+        }
+
+        /* Main Content */
+        .main-content {
+            flex: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+            width: 100%;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--accent-blue), #1e40af);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="white" opacity="0.1"/><circle cx="80" cy="40" r="1" fill="white" opacity="0.1"/><circle cx="40" cy="80" r="1.5" fill="white" opacity="0.1"/></svg>');
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            background: var(--accent-gold);
+            color: var(--text-dark);
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 25px;
+            font-family: inherit;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(251, 191, 36, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(251, 191, 36, 0.4);
+        }
+
+        /* Tournament Cards */
+        .tournament-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .tournament-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 1px solid var(--border);
+        }
+
+        .tournament-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .card-header {
+            background: linear-gradient(135deg, var(--accent-blue), #1e40af);
+            color: white;
+            padding: 1.5rem;
+            position: relative;
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-subtitle {
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+
+        .card-body {
+            padding: 1.5rem;
+        }
+
+        .tournament-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-item {
+            text-align: center;
+        }
+
+        .info-label {
+            font-size: 0.8rem;
+            color: #64748b;
+            margin-bottom: 0.5rem;
+        }
+
+        .info-value {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .prize-value {
+            color: var(--accent-gold);
+        }
+
+        .players-count {
+            color: var(--accent-blue);
+        }
+
+        .join-button {
+            width: 100%;
+            background: var(--accent-blue);
+            color: white;
+            padding: 1rem;
+            border: none;
+            border-radius: 10px;
+            font-family: inherit;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .join-button:hover {
+            background: #1e40af;
+            transform: translateY(-2px);
+        }
+
+        .join-button:disabled {
+            background: var(--border);
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* Tournament Status Tabs */
+        .tournament-tabs {
+            display: flex;
+            background: var(--bg-secondary);
+            border-radius: 10px;
+            padding: 0.25rem;
+            margin-bottom: 2rem;
+        }
+
+        .tournament-tab {
+            flex: 1;
+            padding: 0.75rem;
+            text-align: center;
+            background: none;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .tournament-tab.active {
+            background: white;
+            color: var(--accent-blue);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Referral Section */
+        .referral-container {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .referral-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--bg-primary);
+            border-radius: 10px;
+            border: 1px solid var(--border);
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--accent-blue);
+        }
+
+        .stat-label {
+            color: #64748b;
+            margin-top: 0.5rem;
+        }
+
+        .referral-code-container {
+            background: var(--bg-secondary);
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .referral-code {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-blue);
+            margin: 1rem 0;
+            padding: 1rem;
+            background: white;
+            border-radius: 10px;
+            border: 2px dashed var(--accent-blue);
+        }
+
+        .share-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .share-button {
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .share-whatsapp {
+            background: #25D366;
+            color: white;
+        }
+
+        .share-telegram {
+            background: #0088cc;
+            color: white;
+        }
+
+        .share-link {
+            background: var(--accent-blue);
+            color: white;
+        }
+
+        /* Profile Section */
+        .profile-container {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .profile-header {
+            background: linear-gradient(135deg, var(--accent-blue), #1e40af);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .profile-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: var(--accent-gold);
+            margin: 0 auto 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--text-dark);
+        }
+
+        .profile-name {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .profile-uid {
+            opacity: 0.9;
+            font-size: 1rem;
+        }
+
+        .profile-body {
+            padding: 2rem;
+        }
+
+        .profile-actions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .action-button {
+            padding: 1rem;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .topup-button {
+            background: var(--accent-gold);
+            color: var(--text-dark);
+        }
+
+        .history-button {
+            background: var(--accent-blue);
+            color: white;
+        }
+
+        /* Modals */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            padding: 1rem;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            max-width: 500px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+            color: var(--text-dark);
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--accent-blue);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .modal-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: flex-end;
+        }
+
+        .modal-button {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .modal-button.primary {
+            background: var(--accent-blue);
+            color: white;
+        }
+
+        .modal-button.secondary {
+            background: var(--bg-secondary);
+            color: var(--text-dark);
+        }
+
+        /* Registration List */
+        .registration-list {
+            margin-top: 2rem;
+        }
+
+        .registration-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+            background: var(--bg-primary);
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            border: 1px solid var(--border);
+        }
+
+        .registration-info h4 {
+            margin-bottom: 0.5rem;
+        }
+
+        .registration-status {
+            font-size: 0.9rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 15px;
+            font-weight: bold;
+        }
+
+        .status-active {
+            background: var(--success-green);
+            color: white;
+        }
+
+        .status-pending {
+            background: var(--warning-orange);
+            color: white;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .tournament-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .share-buttons {
+                flex-direction: column;
+            }
+
+            .modal-actions {
+                flex-direction: column;
+            }
+
+            .tournament-info {
+                grid-template-columns: 1fr;
+            }
+
+            .profile-actions {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid var(--accent-blue);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Success Animation */
+        .success-animation {
+            color: var(--success-green);
+            animation: bounce 0.6s ease;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 60%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-20px); }
+            80% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-trophy"></i> Tournament Arena
+                </div>
+                <div class="user-info">
+                    <div class="wallet-balance">
+                        <i class="fas fa-coins"></i> ₹<span id="walletBalance">500</span>
+                    </div>
+                    <div class="avatar" id="userAvatar">R</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="nav-tabs">
+            <div class="nav-content">
+                <button class="nav-tab active" data-section="home">
+                    <i class="fas fa-home"></i> Home
+                </button>
+                <button class="nav-tab" data-section="tournaments">
+                    <i class="fas fa-gamepad"></i> Tournaments
+                </button>
+                <button class="nav-tab" data-section="referral">
+                    <i class="fas fa-share-alt"></i> Refer & Earn
+                </button>
+                <button class="nav-tab" data-section="profile">
+                    <i class="fas fa-user"></i> Profile
+                </button>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Home Section -->
+            <section id="home" class="section active">
+                <div class="hero">
+                    <div class="hero-content">
+                        <h1>Free Fire Championships</h1>
+                        <p>Join epic tournaments, win amazing prizes, and become a legend!</p>
+                        <button class="cta-button" onclick="switchSection('tournaments')">
+                            <i class="fas fa-fire"></i> Play Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">1,247</div>
+                        <div class="stat-label">Active Players</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">₹50,000</div>
+                        <div class="stat-label">Total Prizes</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">25</div>
+                        <div class="stat-label">Live Tournaments</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tournaments Section -->
+            <section id="tournaments" class="section">
+                <div class="tournament-tabs">
+                    <button class="tournament-tab active" data-status="live">Live</button>
+                    <button class="tournament-tab" data-status="upcoming">Upcoming</button>
+                    <button class="tournament-tab" data-status="past">Past</button>
+                </div>
+
+                <div class="tournament-grid" id="tournamentGrid">
+                    <!-- Tournament cards will be populated here -->
+                </div>
+            </section>
+
+            <!-- Referral Section -->
+            <section id="referral" class="section">
+                <div class="referral-container">
+                    <h2 style="text-align: center; margin-bottom: 2rem;">Refer Friends & Earn Rewards</h2>
+                    
+                    <div class="referral-stats">
+                        <div class="stat-card">
+                            <div class="stat-number" id="referralCount">12</div>
+                            <div class="stat-label">Friends Referred</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" id="referralEarnings">₹600</div>
+                            <div class="stat-label">Total Earned</div>
+                        </div>
+                    </div>
+
+                    <div class="referral-code-container">
+                        <h3>Your Referral Code</h3>
+                        <div class="referral-code" id="referralCode">ROHAN2024</div>
+                        <p style="color: #64748b;">Share this code and earn ₹50 for each friend who joins!</p>
+                    </div>
+
+                    <div class="share-buttons">
+                        <button class="share-button share-whatsapp" onclick="shareReferral('whatsapp')">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </button>
+                        <button class="share-button share-telegram" onclick="shareReferral('telegram')">
+                            <i class="fab fa-telegram"></i> Telegram
+                        </button>
+                        <button class="share-button share-link" onclick="shareReferral('copy')">
+                            <i class="fas fa-link"></i> Copy Link
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Profile Section -->
+            <section id="profile" class="section">
+                <div class="profile-container">
+                    <div class="profile-header">
+                        <div class="profile-avatar">R</div>
+                        <div class="profile-name" id="userName">Rohan Sharma</div>
+                        <div class="profile-uid">Free Fire UID: <span id="userUID">987654321</span></div>
+                    </div>
+                    
+                    <div class="profile-body">
+                        <div class="profile-actions">
+                            <button class="action-button topup-button" onclick="openTopupModal()">
+                                <i class="fas fa-plus"></i> Top-up Wallet
+                            </button>
+                            <button class="action-button history-button" onclick="showRegistrations()">
+                                <i class="fas fa-history"></i> My Tournaments
+                            </button>
+                        </div>
+
+                        <div class="registration-list" id="registrationList" style="display: none;">
+                            <h3>My Tournament Registrations</h3>
+                            <!-- Registration items will be populated here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Registration Modal -->
+        <div class="modal" id="registrationModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Join Tournament</h2>
+                    <p id="tournamentDetails">Summer Clash Royale - Entry Fee: ₹50</p>
+                </div>
+                
+                <form id="registrationForm">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-input" id="playerName" placeholder="Enter your full name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Free Fire UID</label>
+                        <input type="text" class="form-input" id="playerUID" placeholder="Enter your Free Fire UID" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" class="form-input" id="playerPhone" placeholder="Enter your phone number" required>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <button type="button" class="modal-button secondary" onclick="closeModal('registrationModal')">Cancel</button>
+                        <button type="submit" class="modal-button primary">
+                            <i class="fas fa-credit-card"></i> Pay & Join
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Top-up Modal -->
+        <div class="modal" id="topupModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Add Money to Wallet</h2>
+                    <p>Choose amount to add to your wallet</p>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Select Amount</label>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1rem;">
+                        <button type="button" class="amount-button" onclick="selectAmount(100)">₹100</button>
+                        <button type="button" class="amount-button" onclick="selectAmount(250)">₹250</button>
+                        <button type="button" class="amount-button" onclick="selectAmount(500)">₹500</button>
+                        <button type="button" class="amount-button" onclick="selectAmount(1000)">₹1000</button>
+                        <button type="button" class="amount-button" onclick="selectAmount(2000)">₹2000</button>
+                        <button type="button" class="amount-button" onclick="selectAmount(5000)">₹5000</button>
+                    </div>
+                    <input type="number" class="form-input" id="customAmount" placeholder="Or enter custom amount" min="50" max="10000">
+                </div>
+                
+                <div class="modal-actions">
+                    <button type="button" class="modal-button secondary" onclick="closeModal('topupModal')">Cancel</button>
+                    <button type="button" class="modal-button primary" onclick="processPayment()">
+                        <i class="fas fa-credit-card"></i> Add Money
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-auth-compat.js"></script>
+    
+    <!-- Razorpay SDK -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+    <script>
+        // Firebase Configuration (Replace with your config)
+        const firebaseConfig = {
+            apiKey: "your-api-key",
+            authDomain: "tournament-app.firebaseapp.com",
+            projectId: "tournament-app",
+            storageBucket: "tournament-app.appspot.com",
+            messagingSenderId: "123456789",
+            appId: "your-app-id"
+        };
+
+        // Initialize Firebase
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.firestore();
+        const auth = firebase.auth();
+
+        // Sample tournament data
+        const tournaments = {
+            live: [
+                {
+                    id: 't1',
+                    title: 'Summer Clash Royale',
+                    time: '6:00 PM Today',
+                    map: 'Bermuda',
+                    prize: 1000,
+                    entryFee: 50,
+                    players: 45,
+                    maxPlayers: 100,
+                    roomId: '12345',
+                    roomPass: 'abc123'
+                },
+                {
+                    id: 't2',
+                    title: 'Friday Night Showdown',
+                    time: '8:30 PM Today',
+                    map: 'Purgatory',
+                    prize: 750,
+                    entryFee: 35,
+                    players: 23,
+                    maxPlayers: 50,
+                    roomId: '67890',
+                    roomPass: 'xyz789'
+                }
+            ],
+            upcoming: [
+                {
+                    id: 't3',
+                    title: 'Weekend Warriors',
+                    time: 'Tomorrow 7:00 PM',
+                    map: 'Kalahari',
+                    prize: 2000,
+                    entryFee: 100,
+                    players: 12,
+                    maxPlayers: 100,
+                    roomId: 'TBA',
+                    roomPass: 'TBA'
+                }
+            ],
+            past: [
+                {
+                    id: 't4',
+                    title: 'Monday Mayhem',
+                    time: 'Yesterday 6:00 PM',
+                    map: 'Bermuda',
+                    prize: 500,
+                    entryFee: 25,
+                    players: 50,
+                    maxPlayers: 50,
+                    winner: 'You placed 4th!'
+                }
+            ]
+        };
+
+        // Current user data
+        let currentUser = {
+            name: 'Rohan Sharma',
+            uid: '987654321',
+            walletBalance: 500,
+            referralCode: 'ROHAN2024',
+            referralCount: 12,
+            referralEarnings: 600,
+            registrations: ['t1', 't3']
+        };
+
+        // App State
+        let currentTournamentStatus = 'live';
+        let selectedTournament = null;
+
+        // Initialize App
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeApp();
+        });
+
+        function initializeApp() {
+            setupNavigation();
+            setupTournamentTabs();
+            loadTournaments();
+            updateUserInfo();
+            setupAmountButtons();
+        }
+
+        // Navigation
+        function setupNavigation() {
+            const navTabs = document.querySelectorAll('.nav-tab');
+            navTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const section = tab.dataset.section;
+                    switchSection(section);
+                });
+            });
+        }
+
+        function switchSection(sectionName) {
+            // Update nav tabs
+            document.querySelectorAll('.nav-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            document.querySelector(`[data-section="${sectionName}"]`).classList.add('active');
+
+            // Update sections
+            document.querySelectorAll('.section').forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(sectionName).classList.add('active');
+        }
+
+        // Tournament Management
+        function setupTournamentTabs() {
+            const tournamentTabs = document.querySelectorAll('.tournament-tab');
+            tournamentTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    currentTournamentStatus = tab.dataset.status;
+                    
+                    // Update active tab
+                    tournamentTabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+                    
+                    loadTournaments();
+                });
+            });
+        }
+
+        function loadTournaments() {
+            const grid = document.getElementById('tournamentGrid');
+            const tournamentList = tournaments[currentTournamentStatus] || [];
+            
+            grid.innerHTML = '';
+            
+            if (tournamentList.length === 0) {
+                grid.innerHTML = '<p style="text-align: center; color: #64748b; grid-column: 1/-1;">No tournaments available.</p>';
+                return;
+            }
+            
+            tournamentList.forEach(tournament => {
+                const card = createTournamentCard(tournament);
+                grid.appendChild(card);
+            });
+        }
+
+        function createTournamentCard(tournament) {
+            const card = document.createElement('div');
+            card.className = 'tournament-card';
+            
+            const isRegistered = currentUser.registrations.includes(tournament.id);
+            const isFull = tournament.players >= tournament.maxPlayers;
+            
+            card.innerHTML = `
+                <div class="card-header">
+                    <div class="card-title">${tournament.title}</div>
+                    <div class="card-subtitle">
+                        <i class="fas fa-clock"></i> ${tournament.time}
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="tournament-info">
+                        <div class="info-item">
+                            <div class="info-label">Prize Pool</div>
+                            <div class="info-value prize-value">₹${tournament.prize}</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">Entry Fee</div>
+                            <div class="info-value">₹${tournament.entryFee}</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">Map</div>
+                            <div class="info-value">${tournament.map}</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">Players</div>
+                            <div class="info-value players-count">${tournament.players}/${tournament.maxPlayers}</div>
+                        </div>
+                    </div>
+                    ${currentTournamentStatus === 'past' && tournament.winner ? 
+                        `<div style="text-align: center; color: var(--accent-gold); font-weight: bold; margin-bottom: 1rem;">
+                            <i class="fas fa-trophy"></i> ${tournament.winner}
+                        </div>` : ''
+                    }
+                    ${currentTournamentStatus !== 'past' ? 
+                        `<button class="join-button" 
+                            ${isRegistered || isFull ? 'disabled' : ''} 
+                            onclick="openRegistrationModal('${tournament.id}')">
+                            ${isRegistered ? 'Already Registered' : 
+                              isFull ? 'Tournament Full' : 
+                              `<i class="fas fa-gamepad"></i> Join Tournament`}
+                        </button>` : ''
+                    }
+                </div>
+            `;
+            
+            return card;
+        }
+
+        // Modal Management
+        function openRegistrationModal(tournamentId) {
+            selectedTournament = findTournamentById(tournamentId);
+            if (!selectedTournament) return;
+            
+            document.getElementById('tournamentDetails').textContent = 
+                `${selectedTournament.title} - Entry Fee: ₹${selectedTournament.entryFee}`;
+            
+            // Pre-fill user data
+            document.getElementById('playerName').value = currentUser.name;
+            document.getElementById('playerUID').value = currentUser.uid;
+            
+            openModal('registrationModal');
+        }
+
+        function openTopupModal() {
+            openModal('topupModal');
+        }
+
+        function openModal(modalId) {
+            document.getElementById(modalId).classList.add('active');
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+        }
+
+        // Registration Process
+        document.getElementById('registrationForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            if (!selectedTournament) return;
+            
+            const submitButton = e.target.querySelector('button[type="submit"]');
+            const originalText = submitButton.innerHTML;
+            
+            submitButton.innerHTML = '<div class="loading"></div> Processing...';
+            submitButton.disabled = true;
+            
+            try {
+                // Check wallet balance
+                if (currentUser.walletBalance < selectedTournament.entryFee) {
+                    throw new Error('Insufficient wallet balance');
+                }
+                
+                // Simulate payment processing
+                await new Promise(resolve => setTimeout(resolve, 2000));
+                
+                // Join tournament
+                await joinTournament(selectedTournament.id, {
+                    name: document.getElementById('playerName').value,
+                    uid: document.getElementById('playerUID').value,
+                    phone: document.getElementById('playerPhone').value
+                });
+                
+                submitButton.innerHTML = '<i class="fas fa-check success-animation"></i> Joined Successfully!';
+                
+                setTimeout(() => {
+                    closeModal('registrationModal');
+                    loadTournaments();
+                    updateUserInfo();
+                    submitButton.innerHTML = originalText;
+                    submitButton.disabled = false;
+                }, 1500);
+                
+            } catch (error) {
+                alert('Registration failed: ' + error.message);
+                submitButton.innerHTML = originalText;
+                submitButton.disabled = false;
+            }
+        });
+
+        async function joinTournament(tournamentId, playerData) {
+            // Deduct entry fee from wallet
+            currentUser.walletBalance -= selectedTournament.entryFee;
+            
+            // Add to registrations
+            if (!currentUser.registrations.includes(tournamentId)) {
+                currentUser.registrations.push(tournamentId);
+            }
+            
+            // Update tournament player count
+            const tournament = findTournamentById(tournamentId);
+            if (tournament) {
+                tournament.players++;
+            }
+            
+            // In real app, this would be Firebase operations:
+            /*
+            await db.collection('users').doc(currentUser.id).update({
+                walletBalance: currentUser.walletBalance,
+                registrations: currentUser.registrations
+            });
+            
+            await db.collection('tournaments').doc(tournamentId)
+                .collection('registrations').add({
+                    userId: currentUser.id,
+                    playerData: playerData,
+                    timestamp: firebase.firestore.FieldValue.serverTimestamp()
+                });
+            */
+        }
+
+        // Payment Processing
+        function setupAmountButtons() {
+            const style = document.createElement('style');
+            style.textContent = `
+                .amount-button {
+                    padding: 1rem;
+                    border: 2px solid var(--border);
+                    border-radius: 10px;
+                    background: white;
+                    cursor: pointer;
+                    font-family: inherit;
+                    font-weight: bold;
+                    transition: all 0.3s ease;
+                }
+                .amount-button:hover, .amount-button.selected {
+                    border-color: var(--accent-blue);
+                    background: var(--accent-blue);
+                    color: white;
+                }
+            `;
+            document.head.appendChild(style);
+        }
+
+        function selectAmount(amount) {
+            document.querySelectorAll('.amount-button').forEach(btn => {
+                btn.classList.remove('selected');
+            });
+            event.target.classList.add('selected');
+            document.getElementById('customAmount').value = amount;
+        }
+
+        async function processPayment() {
+            const amount = document.getElementById('customAmount').value;
+            if (!amount || amount < 50) {
+                alert('Please select or enter an amount (minimum ₹50)');
+                return;
+            }
+            
+            // Simulate Razorpay integration
+            const options = {
+                key: 'rzp_test_your_key_here', // Replace with your Razorpay key
+                amount: amount * 100, // Amount in paise
+                currency: 'INR',
+                name: 'Tournament Arena',
+                description: 'Wallet Top-up',
+                handler: function(response) {
+                    // Payment successful
+                    currentUser.walletBalance += parseInt(amount);
+                    updateUserInfo();
+                    closeModal('topupModal');
+                    
+                    // Show success message
+                    alert(`₹${amount} added to your wallet successfully!`);
+                    
+                    // In real app, verify payment on server:
+                    /*
+                    fetch('/verify-payment', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            razorpay_payment_id: response.razorpay_payment_id,
+                            amount: amount
+                        })
+                    });
+                    */
+                },
+                prefill: {
+                    name: currentUser.name,
+                    contact: '9999999999'
+                },
+                theme: {
+                    color: '#2563EB'
+                }
+            };
+            
+            // In real app, use: const rzp = new Razorpay(options); rzp.open();
+            // For demo, simulate success
+            setTimeout(() => {
+                currentUser.walletBalance += parseInt(amount);
+                updateUserInfo();
+                closeModal('topupModal');
+                alert(`₹${amount} added to your wallet successfully!`);
+            }, 1000);
+        }
+
+        // Referral System
+        function shareReferral(platform) {
+            const referralLink = `https://tournament-arena.com?ref=${currentUser.referralCode}`;
+            const message = `Join Tournament Arena with my referral code ${currentUser.referralCode} and get ₹50 bonus! ${referralLink}`;
+            
+            switch(platform) {
+                case 'whatsapp':
+                    window.open(`https://wa.me/?text=${encodeURIComponent(message)}`);
+                    break;
+                case 'telegram':
+                    window.open(`https://t.me/share/url?url=${encodeURIComponent(referralLink)}&text=${encodeURIComponent(message)}`);
+                    break;
+                case 'copy':
+                    navigator.clipboard.writeText(referralLink).then(() => {
+                        alert('Referral link copied to clipboard!');
+                    });
+                    break;
+            }
+        }
+
+        // Profile Management
+        function showRegistrations() {
+            const registrationList = document.getElementById('registrationList');
+            const isVisible = registrationList.style.display !== 'none';
+            
+            if (isVisible) {
+                registrationList.style.display = 'none';
+                return;
+            }
+            
+            registrationList.innerHTML = '<h3>My Tournament Registrations</h3>';
+            
+            const userTournaments = getAllTournaments().filter(t => 
+                currentUser.registrations.includes(t.id)
+            );
+            
+            if (userTournaments.length === 0) {
+                registrationList.innerHTML += '<p style="color: #64748b;">No tournaments registered yet.</p>';
+            } else {
+                userTournaments.forEach(tournament => {
+                    const item = document.createElement('div');
+                    item.className = 'registration-item';
+                    item.innerHTML = `
+                        <div class="registration-info">
+                            <h4>${tournament.title}</h4>
+                            <p style="color: #64748b;">${tournament.time} • ${tournament.map}</p>
+                        </div>
+                        <div class="registration-status status-active">Active</div>
+                    `;
+                    registrationList.appendChild(item);
+                });
+            }
+            
+            registrationList.style.display = 'block';
+        }
+
+        // Utility Functions
+        function findTournamentById(id) {
+            const allTournaments = getAllTournaments();
+            return allTournaments.find(t => t.id === id);
+        }
+
+        function getAllTournaments() {
+            return [...tournaments.live, ...tournaments.upcoming, ...tournaments.past];
+        }
+
+        function updateUserInfo() {
+            document.getElementById('walletBalance').textContent = currentUser.walletBalance;
+            document.getElementById('userName').textContent = currentUser.name;
+            document.getElementById('userUID').textContent = currentUser.uid;
+            document.getElementById('referralCode').textContent = currentUser.referralCode;
+            document.getElementById('referralCount').textContent = currentUser.referralCount;
+            document.getElementById('referralEarnings').textContent = `₹${currentUser.referralEarnings}`;
+            
+            // Update avatar
+            const avatars = document.querySelectorAll('.avatar, .profile-avatar');
+            avatars.forEach(avatar => {
+                avatar.textContent = currentUser.name.charAt(0).toUpperCase();
+            });
+        }
+
+        // Firebase Auth (when ready)
+        /*
+        auth.onAuthStateChanged(user => {
+            if (user) {
+                // Load user data from Firestore
+                loadUserData(user.uid);
+            } else {
+                // Redirect to login
+                window.location.href = '/login.html';
+            }
+        });
+
+        async function loadUserData(userId) {
+            const userDoc = await db.collection('users').doc(userId).get();
+            if (userDoc.exists) {
+                currentUser = { id: userId, ...userDoc.data() };
+                updateUserInfo();
+            }
+        }
+        */
+
+        // Close modals when clicking outside
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('modal')) {
+                e.target.classList.remove('active');
+            }
+        });
+
+        // Prevent form submission on Enter key in amount input
+        document.getElementById('customAmount').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                processPayment();
+            }
+        });
+    </script>
+</body><script type="text/javascript">
+	atOptions = {
+		'key' : 'cde2368f3678f3ec0a5fb7e03507bb42',
+		'format' : 'iframe',
+		'height' : 90,
+		'width' : 728,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/cde2368f3678f3ec0a5fb7e03507bb42/invoke.js"></script>
+</html>
